@@ -1,0 +1,196 @@
+{
+    "865a81e2edd236c5e5163ddda9fa4e53_500_50": {
+        "chunking": {
+            "methods": {
+                "fixed": {
+                    "num_chunks": 1145,
+                    "avg_length": 499.6,
+                    "std_dev": 2.5,
+                    "intra_similarity": 0.6001,
+                    "inter_similarity": 0.2872,
+                    "latency_s": 0.002
+                },
+                "sentence": {
+                    "num_chunks": 791,
+                    "avg_length": 649.3,
+                    "std_dev": 451.8,
+                    "intra_similarity": 0.5514,
+                    "inter_similarity": 0.3233,
+                    "latency_s": 0.014
+                },
+                "paragraph": {
+                    "num_chunks": 2810,
+                    "avg_length": 181.4,
+                    "std_dev": 216.9,
+                    "intra_similarity": 0.4115,
+                    "inter_similarity": 0.2175,
+                    "latency_s": 0.006
+                },
+                "semantic": {
+                    "num_chunks": 2870,
+                    "avg_length": 177.8,
+                    "std_dev": 250.8,
+                    "intra_similarity": 0.3098,
+                    "inter_similarity": 0.2185,
+                    "latency_s": 7.127
+                },
+                "sliding": {
+                    "num_chunks": 632,
+                    "avg_length": 1601.4,
+                    "std_dev": 168.7,
+                    "intra_similarity": 0.6532,
+                    "inter_similarity": 0.3651,
+                    "latency_s": 0.017
+                },
+                "recursive": {
+                    "num_chunks": 1190,
+                    "avg_length": 454.1,
+                    "std_dev": 62.9,
+                    "intra_similarity": 0.5587,
+                    "inter_similarity": 0.2903,
+                    "latency_s": 0.25
+                },
+                "markdown": {
+                    "num_chunks": 72,
+                    "avg_length": 7153.4,
+                    "std_dev": 13972.7,
+                    "intra_similarity": 0.457,
+                    "inter_similarity": 0.3132,
+                    "latency_s": 0.013
+                }
+            },
+            "scores": {
+                "fixed": 0.7729,
+                "sentence": 0.6225,
+                "paragraph": 0.7146,
+                "semantic": 0.5932,
+                "sliding": 0.647,
+                "recursive": 0.7162,
+                "markdown": 0.2945
+            },
+            "best_method": "fixed",
+            "best_score": 0.7729
+        },
+        "embedding": {
+            "models": {
+                "tfidf": {
+                    "dimension": 384,
+                    "count": 1145,
+                    "avg_cosine_similarity": 0.133,
+                    "intra_similarity": 0.2525,
+                    "inter_similarity": 0.2789,
+                    "latency_s": 0.157
+                },
+                "word2vec": {
+                    "dimension": 100,
+                    "count": 1145,
+                    "avg_cosine_similarity": 0.7986,
+                    "intra_similarity": 0.9708,
+                    "inter_similarity": 0.7799,
+                    "latency_s": 1.859
+                },
+                "glove": {
+                    "dimension": 100,
+                    "count": 1145,
+                    "avg_cosine_similarity": 0.6297,
+                    "intra_similarity": 0.8483,
+                    "inter_similarity": 0.5493,
+                    "latency_s": 83.388
+                },
+                "bert": {
+                    "dimension": 768,
+                    "count": 1145,
+                    "avg_cosine_similarity": 0.7493,
+                    "intra_similarity": 0.8221,
+                    "inter_similarity": 0.8128,
+                    "latency_s": 27.362
+                },
+                "sbert": {
+                    "dimension": 384,
+                    "count": 1145,
+                    "avg_cosine_similarity": 0.2936,
+                    "intra_similarity": 0.4225,
+                    "inter_similarity": 0.5868,
+                    "latency_s": 5.664
+                },
+                "openai": {
+                    "dimension": 384,
+                    "count": 1145,
+                    "avg_cosine_similarity": 0.2936,
+                    "intra_similarity": 0.4225,
+                    "inter_similarity": 0.5868,
+                    "latency_s": 5.501
+                },
+                "instructor": {
+                    "dimension": 384,
+                    "count": 1145,
+                    "avg_cosine_similarity": 0.2936,
+                    "intra_similarity": 0.4225,
+                    "inter_similarity": 0.5868,
+                    "latency_s": 6.028
+                }
+            },
+            "scores": {
+                "tfidf": 0.45,
+                "word2vec": 0.5777,
+                "glove": 0.6783,
+                "bert": 0.4361,
+                "sbert": 0.3207,
+                "openai": 0.3207,
+                "instructor": 0.3207
+            },
+            "best_model": "glove",
+            "best_score": 0.6783
+        },
+        "retrieval": {
+            "methods": {
+                "similarity": {
+                    "top_k_accuracy": 0.0,
+                    "avg_score": 0.0,
+                    "score_std": 0.0,
+                    "latency_s": 16.941
+                },
+                "bm25": {
+                    "top_k_accuracy": 1.0,
+                    "avg_score": 20.3582,
+                    "score_std": 14.6227,
+                    "latency_s": 0.684
+                },
+                "dpr": {
+                    "top_k_accuracy": 0.0,
+                    "avg_score": 0.0,
+                    "score_std": 0.0,
+                    "latency_s": 17.22
+                },
+                "hybrid": {
+                    "top_k_accuracy": 0.0,
+                    "avg_score": 0.0,
+                    "score_std": 0.0,
+                    "latency_s": 18.084
+                },
+                "reranking": {
+                    "top_k_accuracy": 0.0,
+                    "avg_score": 0.0,
+                    "score_std": 0.0,
+                    "latency_s": 18.822
+                },
+                "auto": {
+                    "top_k_accuracy": 0.6,
+                    "avg_score": 24.8086,
+                    "score_std": 16.7484,
+                    "latency_s": 14.794
+                }
+            },
+            "split_info": {
+                "graph_ratio": 1.0,
+                "vector_ratio": 0.0,
+                "fallback_rate": 0.0
+            }
+        },
+        "auto_config": {
+            "chunking_method": "fixed",
+            "embedding_model": "glove"
+        },
+        "profiling_time_s": 267.99
+    }
+}

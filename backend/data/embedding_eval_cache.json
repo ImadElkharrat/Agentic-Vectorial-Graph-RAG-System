@@ -1,0 +1,144 @@
+{
+    "46c287ba81eeb0e3d78a64a30f29cc81": {
+        "models": {
+            "tfidf": {
+                "dimension": 384,
+                "count": 1145,
+                "avg_cosine_similarity": 0.133,
+                "intra_similarity": 0.2525,
+                "inter_similarity": 0.2789,
+                "latency_s": 0.157
+            },
+            "word2vec": {
+                "dimension": 100,
+                "count": 1145,
+                "avg_cosine_similarity": 0.7986,
+                "intra_similarity": 0.9708,
+                "inter_similarity": 0.7799,
+                "latency_s": 1.859
+            },
+            "glove": {
+                "dimension": 100,
+                "count": 1145,
+                "avg_cosine_similarity": 0.6297,
+                "intra_similarity": 0.8483,
+                "inter_similarity": 0.5493,
+                "latency_s": 83.388
+            },
+            "bert": {
+                "dimension": 768,
+                "count": 1145,
+                "avg_cosine_similarity": 0.7493,
+                "intra_similarity": 0.8221,
+                "inter_similarity": 0.8128,
+                "latency_s": 27.362
+            },
+            "sbert": {
+                "dimension": 384,
+                "count": 1145,
+                "avg_cosine_similarity": 0.2936,
+                "intra_similarity": 0.4225,
+                "inter_similarity": 0.5868,
+                "latency_s": 5.664
+            },
+            "openai": {
+                "dimension": 384,
+                "count": 1145,
+                "avg_cosine_similarity": 0.2936,
+                "intra_similarity": 0.4225,
+                "inter_similarity": 0.5868,
+                "latency_s": 5.501
+            },
+            "instructor": {
+                "dimension": 384,
+                "count": 1145,
+                "avg_cosine_similarity": 0.2936,
+                "intra_similarity": 0.4225,
+                "inter_similarity": 0.5868,
+                "latency_s": 6.028
+            }
+        },
+        "scores": {
+            "tfidf": 0.45,
+            "word2vec": 0.5777,
+            "glove": 0.6783,
+            "bert": 0.4361,
+            "sbert": 0.3207,
+            "openai": 0.3207,
+            "instructor": 0.3207
+        },
+        "best_model": "glove",
+        "best_score": 0.6783
+    },
+    "9ea67ec00eac31d5b6ce0aa255876438": {
+        "models": {
+            "tfidf": {
+                "dimension": 384,
+                "count": 1190,
+                "avg_cosine_similarity": 0.1272,
+                "intra_similarity": 0.243,
+                "inter_similarity": 0.2638,
+                "latency_s": 0.158
+            },
+            "word2vec": {
+                "dimension": 100,
+                "count": 1190,
+                "avg_cosine_similarity": 0.8089,
+                "intra_similarity": 0.9702,
+                "inter_similarity": 0.7853,
+                "latency_s": 1.97
+            },
+            "glove": {
+                "dimension": 100,
+                "count": 1190,
+                "avg_cosine_similarity": 0.6146,
+                "intra_similarity": 0.8171,
+                "inter_similarity": 0.4945,
+                "latency_s": 84.601
+            },
+            "bert": {
+                "dimension": 768,
+                "count": 1190,
+                "avg_cosine_similarity": 0.7362,
+                "intra_similarity": 0.8213,
+                "inter_similarity": 0.7733,
+                "latency_s": 28.796
+            },
+            "sbert": {
+                "dimension": 384,
+                "count": 1190,
+                "avg_cosine_similarity": 0.2732,
+                "intra_similarity": 0.4084,
+                "inter_similarity": 0.5882,
+                "latency_s": 5.945
+            },
+            "openai": {
+                "dimension": 384,
+                "count": 1190,
+                "avg_cosine_similarity": 0.2732,
+                "intra_similarity": 0.4084,
+                "inter_similarity": 0.5882,
+                "latency_s": 6.01
+            },
+            "instructor": {
+                "dimension": 384,
+                "count": 1190,
+                "avg_cosine_similarity": 0.2732,
+                "intra_similarity": 0.4084,
+                "inter_similarity": 0.5882,
+                "latency_s": 6.083
+            }
+        },
+        "scores": {
+            "tfidf": 0.45,
+            "word2vec": 0.55,
+            "glove": 0.6851,
+            "bert": 0.4477,
+            "sbert": 0.2952,
+            "openai": 0.2952,
+            "instructor": 0.2952
+        },
+        "best_model": "glove",
+        "best_score": 0.6851
+    }
+}
